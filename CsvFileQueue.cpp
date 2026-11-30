@@ -47,7 +47,7 @@ std::vector<std::string> CsvFileQueue::GetRow()
     if (std::getline(_file, line)) {
         size_t start = 0;
         size_t end = line.find(delimiter);
-        row.push_back(std::to_string(_row_num++)); // add row num as first column
+        row.push_back(std::to_string(++_row_num)); // add row num as first column
  
         while (end != std::string::npos) {
             row.push_back(line.substr(start, end - start));
