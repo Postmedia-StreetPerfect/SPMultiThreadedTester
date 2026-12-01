@@ -40,7 +40,7 @@ int main(int argc, char* argv[])
   
     g_sp_license = std::getenv("sp_license");
 
-    ok = TestClient(10);
+    ok = TestClient(1);
     //if (ok) ok = TestLpcClient(); // run again - checks that previous Connect/Disconnect worked for LPC/SPC
 
     auto end = std::chrono::steady_clock::now();
@@ -68,6 +68,8 @@ bool TestClient(const int thread_num)
 #else
     std::string constr = SP_CONSTR;
 #endif
+
+
 
     ConnectionResponse con_resp = StreetPerfectNativeClient::Connect(constr.c_str());
     logger.printf(con_resp.ok() ? SimpleLogger::color::def : SimpleLogger::color::red

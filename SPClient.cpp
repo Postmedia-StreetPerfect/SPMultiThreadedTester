@@ -80,13 +80,13 @@ namespace sp {
 		std::string CAN_in_function("CAN_AddressCorrection");
 		CStringOut CAN_in_reserved(100, "");
 
-		CStringOut CAN_out_status_flag(100);
+		CStringOut CAN_out_status_flag(10);
 		CStringOut CAN_out_recipient(100);
 		CStringOut CAN_out_reserved(100);
 		CStringOut CAN_out_address_line(200);
 		CStringOut CAN_out_city(100);
-		CStringOut CAN_out_province(100);
-		CStringOut CAN_out_postal_code(100);
+		CStringOut CAN_out_province(20);
+		CStringOut CAN_out_postal_code(20);
 		CStringOut CAN_out_extra_information(200);
 		CStringOut CAN_out_unidentified_component(100);
 
